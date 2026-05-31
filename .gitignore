@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment / Secrets (NEVER commit these)
+.env
+
+# Database (local only)
+reports.db
+
+# OS files
+.DS_Store
+Thumbs.db
